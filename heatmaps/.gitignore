@@ -1,0 +1,9 @@
+.venv/
+.matplotlib/
+__pycache__/
+data/raw/
+data/processed/
+logs/
+*.zip
+*.sqlite
+*~
